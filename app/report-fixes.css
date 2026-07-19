@@ -1,0 +1,36 @@
+/* Isolate the report document from the application shell's global header rules. */
+.report-screen{
+  position:fixed;
+  inset:0;
+  height:100vh;
+  overflow-x:hidden;
+  overflow-y:scroll;
+  overscroll-behavior:contain;
+  -webkit-overflow-scrolling:touch;
+}
+.formal-report>.report-cover{
+  position:relative;
+  top:auto;
+  left:auto;
+  right:auto;
+  z-index:auto;
+  width:100%;
+  height:auto;
+  min-height:680px;
+  padding:55px;
+  display:flex;
+  flex-direction:column;
+  border:0;
+}
+.formal-report>.report-section{
+  position:relative;
+  height:auto;
+  width:100%;
+}
+@media(max-width:850px){
+  .formal-report>.report-cover{min-height:620px;padding:32px}
+}
+@media print{
+  .report-screen{height:auto;overflow:visible}
+  .formal-report>.report-cover{position:relative!important;min-height:100vh}
+}
