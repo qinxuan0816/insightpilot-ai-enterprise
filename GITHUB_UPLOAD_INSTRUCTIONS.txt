@@ -1,0 +1,13 @@
+InsightPilot detail-model fix
+
+This package contains two replacement files:
+- app/page.tsx
+- tests/rendered-html.test.mjs
+
+Upload them to the repository root while preserving the folder paths.
+Suggested commit message:
+Fix record-specific analysis detail models
+
+Validation completed before packaging:
+- npm run lint
+- npm test (3 tests passed)
